@@ -5,9 +5,9 @@ Uses [Semantic-UI](https://semantic-ui.com/)
 
 ### Functionality
 * Search - implemented
-  * by hero name, creator name, series title and comic title.
+  * by hero name, creator name, series title
   * search by story not implemented due to some overlap with series (but I may be wrong)
-  * search results are grouped by character, creator, series, and comic if any appear
+  * search results are grouped by character, creator, series if any appear
   * Restrictions: Marvel API calls only allows parameters with exact name/title or strings starting with. Need to find some way for better search that can get from any part of the name/title
 * Thumbnails - implemented
   * The search results are shown in thumbnail
